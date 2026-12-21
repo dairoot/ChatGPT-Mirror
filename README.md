@@ -5,7 +5,7 @@
 
 ChatGPT Mirror 后台是一个 ChatGPT 镜像站，允许多账号共享管理。实现多人同时使用 ChatGPT 服务。
 
-已停止维护，请迁移至 [Grok Mirror](https://github.com/dairoot/Grok-Mirror)。
+### [视频教程：如何开发一个 AI 镜像站](https://www.bilibili.com/cheese/play/ss490609790?bsource=link_copy)
 
 ## 特点
 
